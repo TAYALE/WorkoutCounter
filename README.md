@@ -1,5 +1,10 @@
 # WorkoutCounter
 
+> **⚠️ Status: initial version — untested, may not work at all**
+> This is an early implementation that has **never been built or run** on a
+> device or emulator. The core logic is unit-tested, but the app itself is
+> unverified and **may not work at all**. Use at your own risk.
+
 Doing workouts at home is fairly simple. You do your situps, squads etc and you need te repeat it and hold a position for a certain period. But how to keep track? This vibe-code project is meant to create an app for my Jolla phone.
 
 WorkoutCounter is a Sailfish OS app that guides interval workouts: a configurable
