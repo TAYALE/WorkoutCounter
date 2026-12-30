@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Name=WorkoutCounter
+Icon=harbour-workoutcounter
+Exec=harbour-workoutcounter

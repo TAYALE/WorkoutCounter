@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="sounds/exercise.wav">sounds/exercise.wav</file>
+        <file alias="sounds/rest.wav">sounds/rest.wav</file>
+        <file alias="sounds/complete.wav">sounds/complete.wav</file>
+    </qresource>
+</RCC>
